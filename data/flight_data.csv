@@ -1,0 +1,6 @@
+Airline,Source,Destination,Hour,Weather,Delayed
+Indigo,DEL,BOM,9,Clear,0
+AirIndia,DEL,BLR,21,Rain,1
+Vistara,MUM,DEL,18,Storm,1
+Indigo,BLR,DEL,6,Clear,0
+SpiceJet,DEL,HYD,23,Fog,1

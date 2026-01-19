@@ -1,0 +1,54 @@
+{
+  "dataset": {
+    "file": "data/flight_data_2024.csv",
+    "total_records": 7079081,
+    "total_columns": 35,
+    "date_range": {
+      "start": "2024-01-01",
+      "end": "2024-01-01",
+      "days": 0
+    }
+  },
+  "delays": {
+    "arrival_delay": {
+      "mean": -2.4635416666666665,
+      "median": -11.0,
+      "std": 51.135548381147494,
+      "min": -80.0,
+      "max": 1407.0,
+      "pct_ontime": 86.99919871794873,
+      "pct_delayed": 13.000801282051283,
+      "pct_severe": 4.066506410256411
+    },
+    "departure_delay": {
+      "mean": 6.740940940940941,
+      "median": -3.0
+    }
+  },
+  "operations": {
+    "cancellation_rate": 0.13,
+    "top_airlines": {
+      "AA": 2495,
+      "DL": 2027,
+      "OO": 963,
+      "MQ": 681,
+      "B6": 677
+    },
+    "top_origins": {
+      "DFW": 719,
+      "ATL": 618,
+      "CLT": 483,
+      "SEA": 342,
+      "LAX": 311
+    },
+    "top_destinations": {
+      "DFW": 740,
+      "ATL": 609,
+      "CLT": 484,
+      "SEA": 343,
+      "LAX": 308
+    },
+    "avg_distance_miles": 910.4641
+  },
+  "analysis_timestamp": "2026-01-17T09:17:25.856199"
+}

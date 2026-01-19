@@ -1,0 +1,78 @@
+{
+  "experiment_date": "2026-01-17T11:48:22.459595",
+  "dataset": {
+    "total_records": 477694,
+    "train_records": 371814,
+    "test_records": 105880,
+    "date_range": "2024-01-01 to 2024-01-29"
+  },
+  "results": [
+    {
+      "experiment": "Baseline (No Historical Data)",
+      "days_history": 0,
+      "num_features": 11,
+      "train_mae": 11.285505405483656,
+      "test_mae": 10.507667158685688,
+      "train_rmse": 16.993478307927642,
+      "test_rmse": 15.015901363478644,
+      "train_r2": 0.9440232463546675,
+      "test_r2": 0.9256933700751452,
+      "test_median_error": 8.150377189801624,
+      "test_within_15min": 76.56497922176048,
+      "test_within_30min": 96.17963732527389,
+      "mae_improvement": 0.0
+    },
+    {
+      "experiment": "With 7-Day History",
+      "days_history": 7,
+      "num_features": 21,
+      "train_mae": 10.549267113302045,
+      "test_mae": 9.289831979118045,
+      "train_rmse": 15.675754509276961,
+      "test_rmse": 13.828512278732777,
+      "train_r2": 0.9523678645517052,
+      "test_r2": 0.9369803958937307,
+      "test_median_error": 7.007805114455357,
+      "test_within_15min": 82.07499055534568,
+      "test_within_30min": 97.10993577635058,
+      "mae_improvement": 11.589967222752911
+    },
+    {
+      "experiment": "With 14-Day History",
+      "days_history": 14,
+      "num_features": 23,
+      "train_mae": 10.542258940518678,
+      "test_mae": 9.293454433733764,
+      "train_rmse": 15.616554655673283,
+      "test_rmse": 13.919857692935773,
+      "train_r2": 0.9527269529635845,
+      "test_r2": 0.9361450834002367,
+      "test_median_error": 7.018478398715424,
+      "test_within_15min": 82.06176803928976,
+      "test_within_30min": 97.11654703437854,
+      "mae_improvement": 11.555492828379608
+    },
+    {
+      "experiment": "With 30-Day History",
+      "days_history": 30,
+      "num_features": 24,
+      "train_mae": 10.542324170466978,
+      "test_mae": 9.302912981736048,
+      "train_rmse": 15.574725628682536,
+      "test_rmse": 13.92620857469196,
+      "train_r2": 0.9529798560379112,
+      "test_r2": 0.9360868029859214,
+      "test_median_error": 7.025634948410429,
+      "test_within_15min": 81.99659992444278,
+      "test_within_30min": 97.10993577635058,
+      "mae_improvement": 11.465477148786395
+    }
+  ],
+  "recommendation": {
+    "optimal_window_days": 7,
+    "optimal_test_mae": 9.289831979118045,
+    "optimal_test_rmse": 13.828512278732777,
+    "optimal_r2": 0.9369803958937307,
+    "improvement_over_baseline": 11.589967222752911
+  }
+}
